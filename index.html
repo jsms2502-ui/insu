@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>중3 인수분해 완전 정복!</title>
+    <style>
+        /* 친구야, 여기서 사이트 디자인을 꾸밀 수 있어! */
+        :root {
+            --primary-color: #4CAF50; /* 기분 좋은 초록색 */
+            --secondary-color: #2196F3; /* 똑똑해 보이는 파란색 */
+            --bg-color: #f0f4f8;
+            --card-bg: #ffffff;
+        }
+
+        body {
+            font-family: 'Gamja Flower', 'Noto Sans KR', sans-serif; /* 귀여운 폰트 */
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 0;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: var(--primary-color);
+            color: white;
+            text-align: center;
+            padding: 2rem 1rem;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        h1 { margin: 0; font-size: 2.5rem; }
+        p.subtitle { font-size: 1.2rem; opacity: 0.9; }
+
+        .container {
+            max-width: 800px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        section {
+            background: var(--card-bg);
+            border-radius: 15px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+        }
+
+        section:hover {
+            transform: translateY(-5px);
+        }
+
+        h2 {
+            color: var(--secondary-color);
+            border-bottom: 2px solid var(--secondary-color);
+            padding-bottom: 10px;
+        }
+
+        .formula-card {
+            background-color: #e3f2fd;
+            border-left: 5px solid var(--secondary-color);
+            padding: 15px;
+            margin: 10px 0;
+            font-size: 1.2rem;
+            font-weight: bold;
+        }
+
+        .quiz-area {
+            text-align: center;
+            padding: 20px;
+            background-color: #fff9c4; /* 노란 포스트잇 느낌 */
+            border-radius: 10px;
+        }
+
+        #question-box {
+            font-size: 2rem;
+            font-weight: bold;
+            margin: 20px 0;
+            color: #d32f2f;
+        }
+
+        #answer-box {
+            font-size: 1.5rem;
+            color: var(--primary-color);
+            margin: 20px 0;
+            display: none; /* 정답은 처음에 숨기기 */
+            font-weight: bold;
+        }
+
+        button {
+            background-color: var(--secondary-color);
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            font-size: 1rem;
+            border-radius: 25px;
+            cursor: pointer;
+            margin: 5px;
+            transition: background 0.3s;
+        }
+
+        button:hover { background-color: #1976D2; }
+        
+        button.show-answer { background-color: #FF9800; }
+        button.show-answer:hover { background-color: #F57C00; }
+
+        footer {
+            text-align: center;
+            padding: 2rem
